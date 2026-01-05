@@ -1,7 +1,7 @@
 # Hello World! 👋  
 
 ## 🚀 About Me  
-I am a **Data Analyst and Machine Learning practitioner** specializing in **Data Engineering** and **Cloud Architecture**.  
+I am a **Data Analyst** specializing in **Data Engineering**, **Machine Learning** and **Cloud Architecture**.  
 I design analytical systems that transform raw information into **structured, scalable, and decision-ready assets**.  
 My work integrates statistical analysis, automation, and cloud infrastructure to enable **reliable datasets, efficient pipelines, and clear insights** across business functions.
 
