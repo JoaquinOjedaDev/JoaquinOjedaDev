@@ -1,11 +1,24 @@
-# Hello World! 👋  
+<div align="center">
+
+# 👋 Hi, I'm Joaquin Ojeda
+
+<p>
+  <a href="https://www.linkedin.com/in/joaquinojeda8/?locale=en_US"><b>LinkedIn</b></a>
+  ·
+  <b>Buenos Aires, Argentina</b>
+</p>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=900&height=80&lines=Analytics+Engineering+%7C+Machine+Learning+%7C+Data+Science;Reliable+Data+%E2%86%92+Scalable+Models+%E2%86%92+Strategic+Decisions+%E2%86%92+Business+Impact)](https://git.io/typing-svg)
+
+</div>
+
+---
 
 ## 🚀 About Me  
-I am a **Data Analyst** specializing in **Data Engineering**, **Machine Learning** and **Cloud Architecture**.  
-I design analytical systems that transform raw information into **structured, scalable, and decision-ready assets**.  
-My work integrates statistical analysis, automation, and cloud infrastructure to enable **reliable datasets, efficient pipelines, and clear insights** across business functions.
+**Data Analyst focused on Data Engineering and ML**  
+I work with **Python, SQL, Tableau, and Google Cloud** to turn raw data into reliable datasets, dashboards, and decision-ready outputs.
 
-Currently completing a **Bachelor’s Degree in Data Science (UNSAM)** while developing projects that combine analytics, ML, and cloud-native data pipelines.
+Currently, I’m a **Data Analyst at Dataxis** and a **Data Science student at UNSAM**, building skills across **data engineering, dimensional modeling, machine learning, and cloud-based analytics systems**.
 
 ---
 
@@ -26,12 +39,11 @@ Currently completing a **Bachelor’s Degree in Data Science (UNSAM)** while dev
   <img src="https://img.shields.io/badge/SQL-%2300758F.svg?style=for-the-badge&logo=database&logoColor=white"/>
   <img src="https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white"/>
   <img src="https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=openjdk" />
-
 </div>
 
 ### Tools & Frameworks  
 <div display="flex">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811.svg?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--Learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=matplotlib&logoColor=black"/>
@@ -43,7 +55,6 @@ Currently completing a **Bachelor’s Degree in Data Science (UNSAM)** while dev
 <div display="flex">
   <img src="https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white"/>
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cloud%20Storage-%234285F4.svg?style=for-the-badge&logo=googlecloud&logoColor=white"/>
 </div>
 
 ---
@@ -56,7 +67,6 @@ Currently completing a **Bachelor’s Degree in Data Science (UNSAM)** while dev
 </div>
 
 ---
-
 
 ### 📩 Let's connect and build something great! 🚀  
 <div display="flex">
