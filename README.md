@@ -41,7 +41,7 @@ An inventory planning project that turns demand forecasts into reorder recommend
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/static/v1?label=&message=SQL&color=00758F&style=for-the-badge)
+![SQL](./assets/badges/sql.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
 
@@ -49,7 +49,7 @@ An inventory planning project that turns demand forecasts into reorder recommend
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![SQL Server](https://img.shields.io/static/v1?label=&message=SQL%20Server&color=A91D22&style=for-the-badge)
+![SQL Server](./assets/badges/sql-server.svg)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 
 ### Analytics & Development
